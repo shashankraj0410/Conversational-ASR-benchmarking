@@ -1,0 +1,21 @@
+filename,ground_truth,locality,whisper_prediction,deepgram_prediction,whisper_entity_correct,deepgram_entity_correct
+1 (1).mp4,"Tu KR Puram aaja mai tujhe wahi mil lunga thik hai","KR Puram","tuk kyaar pura maa ja maa tuk kya vahim indunga tuk kyaa","तू के यार पूरा माझा मैं तुझे वहीं मिलूँगा, ठीक है?",Partial,Partial
+1 (2).mp4,"I will be back from Jayanagar in few hours","Jayanagar","I will be back from Jenager in few hours.","I will be back from जया नगर in few hours.",Yes,Yes
+1 (3).mp4,"Are Indiranagar me gaye the Mahatma Gandhi ek baar milne Indira Gandhi se","Indiranagar","अबे पुर ओवाणी जर मेथाओ पुर नागा इद्रहा ती जभाइ वे जनृएंएंएंएंए पुर तुड दिभाउंएflan हूपए में पुर दिद्रहा इद्रनहे खेडज उसचाशाळ वएर खाणूछाण वेडडशाळ रप पुर तुडए आग थनूए जभाणगाण�","अरे, इंदिरा नगर में गए थे महात्मा गांधी एक बार मिल ले इंदिरा गांधी थे. क्या नहीं.",No,Yes
+1 (4).mp4,"Are ham Sarjapur se baat kar rahe hai aap kaha se bol rahe hai","Sarjapur","पारे हम सर जहा पूर से बात कर रहे है, आप कहा से पूल रहे है","अरे हम sir जयपुर से बात कर रहे हैं. आप कहां से बोल रहे हैं?",Partial,Partial
+1 (5).mp4,"Mai tereko Yeshwanthpur bataya tha waha tera kaam hojaega thik hai","Yeshwanthpur","प्रेंट तर को ये सवन पूर बता हैता मुद नहीं तर कामोजा जे लगा है","मैंने तेरे को यशवंतपुर बताया था वहां तेरा काम हो जाएगा ठीक है.",Partial,Yes
+1 (6).mp4,"Mai Electronic City me rehti hu","Electronic City","ما إليكتونيك ستمريتكم","मैं electronics city में रहती हूं.",No,Yes
+1 (7).mp4,"Can you deliver two farmhouse pizzas at my residence at Majestic","Majestic","Can you deliver to Farmhouse Peasers at my residence at Majestic?","Can यू deliver too farm house पिज़्ज़ा at my residence at my रेजिस्टक",Yes,Partial
+1 (8).mp4,"Ham Koramangala me rehti hu","Koramangala","ครับ โกรบางล่าไม่ร่ะ ติว","हम कोरमंगला में रहते हैं.",No,Yes
+1 (9).mp4,"Are raja Rajajinagar me aaiye","Rajajinagar","Raja, Rata ji nakar maaya","अरे राजा राजा जी नगर में आइए.",Partial,Yes
+1 (10).mp4,"Can we catch up in Silk Board","Silk Board","Can we catch up and soak board?","Can we catch up in silkboard?",Yes,Yes
+1 (11).mp4,"Can you meet me in Whitefield right now","Whitefield","Can you meet me by please right now?","ERROR",No,No
+1 (12).mp4,"Mai Yeshwanthpur me rehti hu","Yeshwanthpur","Me hay asuante por me rejetivo.","ERROR",No,No
+1 (13).mp4,"BTM Layout me rehte hai","BTM Layout","bityam layout mi rata ya","BTCM layout में रहते हैं.",Yes,Yes
+1 (14).mp4,"I am travelling towards Whitefield","Whitefield","I am travelling to a white field.","I'm traveling towards Whitefield.",Yes,Yes
+1 (15).mp4,"Bhaiya do plate chicken Chikkabanavara me bhejwa dijiye to","Chikkabanavara","bhai 2 plaid chicken, chickpea bhanwara mejwati hi haiya to","भैया, दो plate chicken, छक्का बनवा रहा है, भिजवा दीजिए यह तो.",Partial,Partial
+1 (16).mp4,"Hebbal me hamari footwear ki shop hai","Hebbal","حببل بھی ہماری فڑبیر کی شاہب ہے","हैबैल में हमारी footwear की shop है.",No,Yes
+1 (17).mp4,"Bhaiya KR Puram me rehte hai","KR Puram","यह पूर्व मेराते है","भैया k r पूर्व में रहते हैं.",No,Partial
+1 (18).mp4,"Hamara school Rajarajeshwarinagar me hai","Rajarajeshwarinagar","Our School Rajar Raji in Suri Nagar Sista","ERROR",Partial,No
+1 (19).mp4,"Mai Indiranagar me rehti hu","Indiranagar","मैं द्रान राभार मेरे तीु","मैं इंदिरा नगर में रहती हूं.",No,Yes
+1 (20).mp4,"Meri PG HSR Layout me hai","HSR Layout","میری پیجی اچسار لیوٹ میں ہے","ERROR",No,No
